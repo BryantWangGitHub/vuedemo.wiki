@@ -1,4 +1,5 @@
 1. 起步
+    1.1 环境准备(https://github.com/BryantWangGitHub/vuedemo/wiki/1.1-%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87)
 2. 必须了解的
     1. VUE
     2. webpack
