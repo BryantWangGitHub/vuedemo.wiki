@@ -1,10 +1,3 @@
-1. 起步
-    1. [环境准备](https://github.com/BryantWangGitHub/vuedemo/wiki/1.1-%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87)
-2. 必须了解的
-    1. VUE
-    2. webpack
-3. 动手试试吧
-    1. 自定义一个组件
-    2. 引入juqery
-    3. 还有Bootstrap
-    4. 优秀的UI库门
+
+   [学习记录](http://www.unstoppable.website/vue/)
+
